@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "GChat Strikethrough",
+  "version": "1.0",
+  "description": "Applies strikethrough to GChat/Google Chat mentions",
+  "content_scripts": [{
+    "matches": [
+      "https://mail.google.com/*",
+      "https://chat.google.com/*"
+    ],
+    "js": ["content.js"],
+    "css": ["styles.css"],
+    "run_at": "document_idle",
+    "all_frames": true
+  }]
+}
